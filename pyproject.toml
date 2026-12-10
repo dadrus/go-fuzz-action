@@ -19,7 +19,7 @@ module-root = ""
 dev = [
     "coverage==7.17.5",
     "mypy==2.4.1",
-    "ruff==0.17.6",
+    "ruff==0.17.7",
 ]
 
 [tool.ruff]
